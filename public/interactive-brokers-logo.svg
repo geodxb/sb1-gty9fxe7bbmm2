@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 160">
+  <!-- Red geometric shape -->
+  <polygon points="15,15 15,145 65,95 65,65 45,65 45,45 75,45 75,145 15,145" fill="#D32F2F"/>
+  <circle cx="55" cy="105" r="12" fill="#D32F2F"/>
+  
+  <!-- Interactive text -->
+  <text x="140" y="65" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#333">Interactive</text>
+  
+  <!-- Brokers text -->
+  <text x="140" y="105" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#333">Brokers</text>
+</svg>
